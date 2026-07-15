@@ -1,0 +1,4 @@
+/* Accordion — keep custom styles here when Tailwind isn't enough */
+.accordion__body{
+    background: var(--bg-section);
+}

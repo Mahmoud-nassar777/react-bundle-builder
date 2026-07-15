@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+    /* Main */
+
+    --primary: #4F46E5;
+    --primary-hover: #4338CA;
+    --primary-light: #EEF2FF;
+
+    /* Text */
+
+    --text-primary: #1F2937;
+    --text-secondary: #6B7280;
+    --text-light: #9CA3AF;
+
+    /* Background */
+
+    --bg-page: #FFFFFF;
+    --bg-section: #F7F9FF;
+    --bg-card: #FFFFFF;
+
+    /* Border */
+
+    --border: #E5E7EB;
+    --border-active: #4F46E5;
+
+    /* Status */
+
+    --success: #22C55E;
+    --danger: #EF4444;
+    --warning: #F59E0B;
+
+    /* Prices */
+
+    --price: #4F46E5;
+    --old-price: #9CA3AF;
+
+    /* Badge */
+
+    --badge-bg: #4F46E5;
+    --badge-text: #FFFFFF;
+
+    /* Shadows */
+
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, .05);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, .08);
+
+    /* Radius */
+
+    --radius: 12px;
+}
+
+body,
+html {
+    background-color: var(--bg-page);
+    direction:ltr;
+    font-family:"Nunito Sans",sans-serif !important;
+}
+
+.overflow-x-hidden {
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none !important;
+}
+
+.link_abs {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 !important;
+}
+
+
+
+p {
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+@media (min-width: 576px) {
+    .container {
+        max-width: 768px;
+    }
+}
+
+@media (min-width: 768px) {
+    .container {
+        max-width: 960px;
+    }
+}
+
+@media (min-width: 992px) {
+    .container {
+        max-width: 960px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1200px;
+    }
+}
+
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1400px;
+    }
+}
